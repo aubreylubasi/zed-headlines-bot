@@ -1,7 +1,7 @@
 {
  "daily": {
-  "count": 15,
-  "date": "2026-11-28"
+  "count": 1,
+  "date": "2026-11-29"
  },
  "failures": {},
  "feed_cache": {
@@ -9,9 +9,9 @@
  },
  "initialized": true,
  "last_post": {
-  "at": "2026-11-28T16:26:55.190941+00:00",
-  "id": "1405471502649229_122107191843555618",
-  "title": "Police in Lundazi hunt for defiler"
+  "at": "2026-11-29T03:30:36.471250+00:00",
+  "id": "1405471502649229_122107657629555618",
+  "title": "Tshisekedi visits Zambia for talks on mining, energy"
  },
  "recent_titles": [
   {
@@ -205,6 +205,12 @@
    "s": "Police in Lundazi have launched a manhunt for a 31-year-old man who is alleged to have defiled his nine (9) year old sister-in-law in Lundazi’s Chipyola Compound. The minor was being kept by the suspect who happened to be the husband to the victim’s sister. The incident happened on November 22, 2026 around night time. […]",
    "t": "police in lundazi hunt for defiler",
    "title": "Police in Lundazi hunt for defiler"
+  },
+  {
+   "at": "2026-11-29T03:30:36.461188+00:00",
+   "s": "This content is for members only. Visit the site and log in/register to read.",
+   "t": "tshisekedi visits zambia for talks on mining energy",
+   "title": "Tshisekedi visits Zambia for talks on mining, energy"
   }
  ],
  "seen": {
@@ -516,6 +522,7 @@
   "b26ee208ae5c4d75": "2026-11-14T08:38:09.519627+00:00",
   "b293f0be8eac0584": "2026-11-28T10:06:06.409265+00:00",
   "b361fc748ca64f42": "2026-11-25T09:48:35.459289+00:00",
+  "b40c2d563d8115a0": "2026-11-29T03:30:36.461154+00:00",
   "b489189d794e6278": "2026-11-15T11:55:57.877217+00:00",
   "b5059b8d8201a6f3": "2026-11-13T18:00:33.838744+00:00",
   "b5ec39db0899c36b": "2026-11-11T12:28:41.484095+00:00",
