@@ -1,6 +1,6 @@
 {
  "daily": {
-  "count": 8,
+  "count": 10,
   "date": "2026-11-29"
  },
  "failures": {},
@@ -9,17 +9,11 @@
  },
  "initialized": true,
  "last_post": {
-  "at": "2026-11-29T10:46:27.369558+00:00",
-  "id": "1405471502649229_122107944813555618",
-  "title": "President Tshisekedi samples Zambia’s tourism"
+  "at": "2026-11-29T11:43:43.908476+00:00",
+  "id": "1405471502649229_122107982037555618",
+  "title": "First Lady Mutinta Hichilema Arrives In Dubai For 10th Merck Foundation Summit"
  },
  "recent_titles": [
-  {
-   "at": "2026-11-27T10:47:12.621235+00:00",
-   "s": "The High Court has ruled that the detention of former Petauke Central Member of Parliament Mr Emmanuel “Jay Jay” Banda is lawful, finding that he is being held under a valid order committing him to State custody pending trial for an unbailable offence. The court delivered the decision in an ex-tempore ruling on a habeas […]",
-   "t": "court rules jay jay banda s detention lawful",
-   "title": "Court Rules Jay Jay Banda’s Detention Lawful"
-  },
   {
    "at": "2026-11-27T11:45:09.541195+00:00",
    "s": "The Constitutional Court dismissed the petition brought by the LCK Freedom Foundation against Bill 7, now Act No. 13 of 2025, ruling that the process used to amend the Constitution did not breach the supreme law. The judgment keeps in force constitutional changes that the court accepted are major, including changes to how democratic representatives […]",
@@ -217,6 +211,18 @@
    "s": "President of the Democratic Republic of Congo, Félix Tshisekedi, has sampled Zambia’s tourism attractions during a visit to the Victoria Falls and the Mukuni Big Five Safari, hosted by President Hakainde Hichilema. Chief Mukuni of Kazungula District, who received the two Heads of State at Mukuni Big Five, has expressed happiness at hosting the leaders, […]",
    "t": "president tshisekedi samples zambia s tourism",
    "title": "President Tshisekedi samples Zambia’s tourism"
+  },
+  {
+   "at": "2026-11-29T11:42:24.273399+00:00",
+   "s": "",
+   "t": "hichilema tshisekedi agree to prioritise energy mining and trade projects",
+   "title": "Hichilema, Tshisekedi agree to prioritise energy, mining and trade projects"
+  },
+  {
+   "at": "2026-11-29T11:43:43.887710+00:00",
+   "s": "FIRST Lady Mutinta Hichilema has arrived in Dubai, UAE, at the invitation of the Merck Foundation to attend the 10th Edition of the Merck Foundation Summit First Ladies Initiative, marking a decade of dedicated service, impact, and empowerment. She said over the years, the Merck Foundation has been an invaluable partner to Zambia, especially through […] The post First Lady Mutinta Hichilema Arrives In Dubai For 10th Merck Foundation Summit first appeared on Mwebantu .",
+   "t": "first lady mutinta hichilema arrives in dubai for 10th merck foundation summit",
+   "title": "First Lady Mutinta Hichilema Arrives In Dubai For 10th Merck Foundation Summit"
   }
  ],
  "seen": {
@@ -343,6 +349,7 @@
   "3b72258481fbc2a1": "2026-11-19T11:28:32.419176+00:00",
   "3ca93d604c97ccb3": "2026-11-24T12:37:43.194820+00:00",
   "3cb15c4c79421fa5": "2026-11-24T10:32:26.146943+00:00",
+  "3d70378162650ff4": "2026-11-29T11:42:24.280143+00:00",
   "3e81c957beb560a9": "2026-11-11T15:05:02.067407+00:00",
   "40e988c80a0d1a21": "2026-11-20T15:45:29.147786+00:00",
   "41eff76b0df459b5": "2026-11-16T10:20:06.561405+00:00",
@@ -399,6 +406,7 @@
   "5e39d71518479d7e": "2026-11-11T12:28:41.484095+00:00",
   "5e8589f0ac44a6b1": "2026-11-28T16:26:19.442673+00:00",
   "5f0809b6cb484ed2": "2026-11-28T15:25:42.649623+00:00",
+  "5fdb26226ae4a540": "2026-11-29T11:43:43.887674+00:00",
   "5fe52db4ca758716": "2026-11-11T17:10:51.001920+00:00",
   "5ff9fce4045dfb4b": "2026-11-16T11:40:22.209165+00:00",
   "60abf76bd7626af9": "2026-11-23T11:43:10.374795+00:00",
@@ -419,6 +427,7 @@
   "699ad799c07ccb6e": "2026-11-29T10:46:27.359251+00:00",
   "6a3d97e9c1d9d30c": "2026-11-21T19:57:01.448178+00:00",
   "6a46f90a45b53f99": "2026-11-11T12:28:41.484095+00:00",
+  "6a527e8fe4bcb406": "2026-11-29T11:42:24.273367+00:00",
   "6a70754fe3eee841": "2026-11-11T12:28:41.484095+00:00",
   "6ac5cc8b706cbee6": "2026-11-11T18:05:50.463081+00:00",
   "6f01d6d8aedba06f": "2026-11-25T08:26:11.556464+00:00",
@@ -510,6 +519,7 @@
   "a17d54e724450399": "2026-11-15T10:22:06.844098+00:00",
   "a23d052984a53dee": "2026-11-25T19:36:36.586868+00:00",
   "a2e35b56ad8c223c": "2026-11-25T12:59:19.246282+00:00",
+  "a2ee05de1a37da40": "2026-11-29T11:42:24.279498+00:00",
   "a3059185ad52a851": "2026-11-14T14:21:19.381304+00:00",
   "a4b9e2ed72e3412a": "2026-11-12T10:49:58.424510+00:00",
   "a682b695cd735919": "2026-11-27T15:17:05.041844+00:00",
