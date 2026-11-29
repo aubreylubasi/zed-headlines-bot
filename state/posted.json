@@ -1,6 +1,6 @@
 {
  "daily": {
-  "count": 1,
+  "count": 2,
   "date": "2026-11-29"
  },
  "failures": {},
@@ -9,17 +9,11 @@
  },
  "initialized": true,
  "last_post": {
-  "at": "2026-11-29T03:30:36.471250+00:00",
-  "id": "1405471502649229_122107657629555618",
-  "title": "Tshisekedi visits Zambia for talks on mining, energy"
+  "at": "2026-11-29T06:28:30.178036+00:00",
+  "id": "1405471502649229_122107765311555618",
+  "title": "Xavier Chungu: six months, no trial"
  },
  "recent_titles": [
-  {
-   "at": "2026-11-27T05:54:07.528299+00:00",
-   "s": "This content is for members only. Visit the site and log in/register to read.",
-   "t": "aerial geophysical survey results will be ready in 2027 kapala",
-   "title": "Aerial geophysical survey results will be ready in 2027 – Kapala"
-  },
   {
    "at": "2026-11-27T08:24:36.439903+00:00",
    "s": "This content is for members only. Visit the site and log in/register to read.",
@@ -193,6 +187,12 @@
    "s": "This content is for members only. Visit the site and log in/register to read.",
    "t": "tshisekedi visits zambia for talks on mining energy",
    "title": "Tshisekedi visits Zambia for talks on mining, energy"
+  },
+  {
+   "at": "2026-11-29T06:28:30.170929+00:00",
+   "s": "For almost six months, Liberal Democrats president and former Zambia Security Intelligence Service (ZSIS) Director-General Xavier Franklin Chungu has remained in detention without standing trial. Arrested on 28 May 2026 following his appearance on the ThatZed Podcast, Chungu has spent months behind bars while the criminal proceedings against him remain at a preliminary stage. As […]",
+   "t": "xavier chungu six months no trial",
+   "title": "Xavier Chungu: six months, no trial"
   }
  ],
  "seen": {
@@ -234,6 +234,7 @@
   "0e3caf8a8b21fcf7": "2026-11-13T14:02:40.700738+00:00",
   "0e78398789b1d4ea": "2026-11-20T16:48:03.342954+00:00",
   "0f3b1403e4d8640d": "2026-11-28T11:02:34.361924+00:00",
+  "100c335a7d42b4c4": "2026-11-29T06:28:30.170891+00:00",
   "1086ca82e9fbed77": "2026-11-15T11:16:52.810091+00:00",
   "10946c338e124aeb": "2026-11-25T18:39:13.731112+00:00",
   "10c7c1fd774a3402": "2026-11-18T16:55:01.735988+00:00",
