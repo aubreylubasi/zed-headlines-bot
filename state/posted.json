@@ -1,6 +1,6 @@
 {
  "daily": {
-  "count": 14,
+  "count": 16,
   "date": "2026-11-29"
  },
  "failures": {},
@@ -9,23 +9,11 @@
  },
  "initialized": true,
  "last_post": {
-  "at": "2026-11-29T14:41:59.150364+00:00",
-  "id": "1405471502649229_122108131161555618",
-  "title": "Lightning kills 11-yr-old, injures 2 at Solwezi football pitch"
+  "at": "2026-11-29T15:22:42.382357+00:00",
+  "id": "1405471502649229_122108164977555618",
+  "title": "Tonse Pamodzi demands clarity from Hichilema on presidential term limits"
  },
  "recent_titles": [
-  {
-   "at": "2026-11-27T15:15:33.224637+00:00",
-   "s": "At the time of writing, I am preparing to take my children’s adventure book, Jebby the Jellybean living with Diabetes, into a Year 3 classroom and then to a Bookworld signing. The timing feels important. This past Friday, 20 November, was World Children’s Day, and this year’s theme is “My Day. My Rights. My Future.” […]",
-   "t": "do our children understand their bodies",
-   "title": "Do Our Children Understand Their Bodies?"
-  },
-  {
-   "at": "2026-11-27T15:17:05.041881+00:00",
-   "s": "",
-   "t": "president tshisekedi expected in zambia for bilateral talks launch of power projects",
-   "title": "President Tshisekedi expected in Zambia for bilateral talks, launch of power projects"
-  },
   {
    "at": "2026-11-27T16:28:28.405636+00:00",
    "s": "Mungwi District Commissioner Muma Musonda has called for inclusive digital payment systems that cater for the elderly and other vulnerable groups. Mr Musonda has observed that while digital platforms play an important role in enhancing access to services, measures must be put in place to ensure that the elderly and other vulnerable groups are not […]",
@@ -223,6 +211,18 @@
    "s": "This content is for members only. Visit the site and log in/register to read.",
    "t": "lightning kills 11 yr old injures 2 at solwezi football pitch",
    "title": "Lightning kills 11-yr-old, injures 2 at Solwezi football pitch"
+  },
+  {
+   "at": "2026-11-29T15:22:16.545962+00:00",
+   "s": "PRESIDENT Hakainde Hichilema held closed-door bilateral talks with Democratic Republic of Congo President Felix Antoine Tshisekedi Tshilombo on Saturday at the Royal Livingstone Hotel. This is according to a press statement issued by Mr. Clayson Hamasaka, Special Assistant to the President for Press and Public Relations. The talks focused on turning the long-standing relationship between […] The post Hichilema, Tshisekedi Hold Talks On Energy, Mining, Trade And Regional Integration first appeare",
+   "t": "hichilema tshisekedi hold talks on energy mining trade and regional integration",
+   "title": "Hichilema, Tshisekedi Hold Talks On Energy, Mining, Trade And Regional Integration"
+  },
+  {
+   "at": "2026-11-29T15:22:42.376473+00:00",
+   "s": "",
+   "t": "tonse pamodzi demands clarity from hichilema on presidential term limits",
+   "title": "Tonse Pamodzi demands clarity from Hichilema on presidential term limits"
   }
  ],
  "seen": {
@@ -291,6 +291,7 @@
   "1a4d9826e75ae3ab": "2026-11-11T12:28:41.484095+00:00",
   "1a8ffb540a2e2837": "2026-11-22T08:01:15.417172+00:00",
   "1b25665d53339f18": "2026-11-24T20:42:43.414761+00:00",
+  "1b394173da186292": "2026-11-29T15:22:16.545926+00:00",
   "1bfd4d4f5d0318a1": "2026-11-21T06:32:13.930706+00:00",
   "1c8bafa9cb5876e6": "2026-11-21T03:31:06.667979+00:00",
   "1d290d2305f86ef0": "2026-11-11T20:12:24.778203+00:00",
@@ -349,7 +350,7 @@
   "3b72258481fbc2a1": "2026-11-19T11:28:32.419176+00:00",
   "3ca93d604c97ccb3": "2026-11-24T12:37:43.194820+00:00",
   "3cb15c4c79421fa5": "2026-11-24T10:32:26.146943+00:00",
-  "3d70378162650ff4": "2026-11-29T11:42:24.280143+00:00",
+  "3d70378162650ff4": "2026-11-29T15:22:16.562025+00:00",
   "3e81c957beb560a9": "2026-11-11T15:05:02.067407+00:00",
   "40e988c80a0d1a21": "2026-11-20T15:45:29.147786+00:00",
   "41eff76b0df459b5": "2026-11-16T10:20:06.561405+00:00",
@@ -449,6 +450,7 @@
   "773b2ffa857fecac": "2026-11-14T20:52:27.220341+00:00",
   "77571c4c6c4b14af": "2026-11-19T06:55:08.401082+00:00",
   "7791194bcb55bca5": "2026-11-15T12:31:30.231720+00:00",
+  "77b412a980f7407f": "2026-11-29T15:22:42.376439+00:00",
   "77d52e3d31c39867": "2026-11-11T12:28:41.484095+00:00",
   "783c123ff7445697": "2026-11-29T08:43:53.608404+00:00",
   "787f83c9c6fa2232": "2026-11-15T05:28:10.649148+00:00",
@@ -524,7 +526,7 @@
   "a17d54e724450399": "2026-11-15T10:22:06.844098+00:00",
   "a23d052984a53dee": "2026-11-25T19:36:36.586868+00:00",
   "a2e35b56ad8c223c": "2026-11-25T12:59:19.246282+00:00",
-  "a2ee05de1a37da40": "2026-11-29T11:42:24.279498+00:00",
+  "a2ee05de1a37da40": "2026-11-29T15:22:16.561263+00:00",
   "a3059185ad52a851": "2026-11-14T14:21:19.381304+00:00",
   "a4b9e2ed72e3412a": "2026-11-12T10:49:58.424510+00:00",
   "a682b695cd735919": "2026-11-27T15:17:05.041844+00:00",
