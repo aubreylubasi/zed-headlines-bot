@@ -1,6 +1,6 @@
 {
  "daily": {
-  "count": 2,
+  "count": 4,
   "date": "2026-11-29"
  },
  "failures": {},
@@ -9,23 +9,11 @@
  },
  "initialized": true,
  "last_post": {
-  "at": "2026-11-29T06:28:30.178036+00:00",
-  "id": "1405471502649229_122107765311555618",
-  "title": "Xavier Chungu: six months, no trial"
+  "at": "2026-11-29T08:43:53.622290+00:00",
+  "id": "1405471502649229_122107857951555618",
+  "title": "Govt urges citizens to treasure education"
  },
  "recent_titles": [
-  {
-   "at": "2026-11-27T08:24:36.439903+00:00",
-   "s": "This content is for members only. Visit the site and log in/register to read.",
-   "t": "makeni stun power",
-   "title": "Makeni stun Power"
-  },
-  {
-   "at": "2026-11-27T08:25:29.420386+00:00",
-   "s": "",
-   "t": "simuyemba calls for sovereign wealth fund to preserve zambia s mineral resources",
-   "title": "Simuyemba calls for sovereign wealth fund to preserve Zambia’s mineral resources"
-  },
   {
    "at": "2026-11-27T10:47:12.621235+00:00",
    "s": "The High Court has ruled that the detention of former Petauke Central Member of Parliament Mr Emmanuel “Jay Jay” Banda is lawful, finding that he is being held under a valid order committing him to State custody pending trial for an unbailable offence. The court delivered the decision in an ex-tempore ruling on a habeas […]",
@@ -193,6 +181,18 @@
    "s": "For almost six months, Liberal Democrats president and former Zambia Security Intelligence Service (ZSIS) Director-General Xavier Franklin Chungu has remained in detention without standing trial. Arrested on 28 May 2026 following his appearance on the ThatZed Podcast, Chungu has spent months behind bars while the criminal proceedings against him remain at a preliminary stage. As […]",
    "t": "xavier chungu six months no trial",
    "title": "Xavier Chungu: six months, no trial"
+  },
+  {
+   "at": "2026-11-29T08:42:11.623372+00:00",
+   "s": "This content is for members only. Visit the site and log in/register to read.",
+   "t": "bumless woman drags neighbour to court for body shaming",
+   "title": "‘Bumless’ woman drags neighbour to court for body shaming"
+  },
+  {
+   "at": "2026-11-29T08:43:53.608437+00:00",
+   "s": "-Chongwe District Education Board Secretary Priscilla Mwanza has encouraged learners at Ranchdale Academy to treasure education as they progress in their education journey. Ms Mwanza, who was represented by the Human Resource Officer Joyce Musonda, says education has no age limit hence the need to embrace it for a better and educated citizenry that will […]",
+   "t": "govt urges citizens to treasure education",
+   "title": "Govt urges citizens to treasure education"
   }
  ],
  "seen": {
@@ -343,6 +343,7 @@
   "4cab62cdcf961929": "2026-11-11T12:28:41.484095+00:00",
   "4d4e6811c4eeb156": "2026-11-22T04:47:03.045796+00:00",
   "4d50d3f56bc22d6f": "2026-11-13T11:44:11.090240+00:00",
+  "4d9387d4bac3be76": "2026-11-29T08:42:11.623336+00:00",
   "4e95deb770ccfc91": "2026-11-25T18:39:13.732582+00:00",
   "507b936216dc9644": "2026-11-14T12:22:56.476020+00:00",
   "50a970992ea2e172": "2026-11-11T12:28:41.484095+00:00",
@@ -411,6 +412,7 @@
   "77571c4c6c4b14af": "2026-11-19T06:55:08.401082+00:00",
   "7791194bcb55bca5": "2026-11-15T12:31:30.231720+00:00",
   "77d52e3d31c39867": "2026-11-11T12:28:41.484095+00:00",
+  "783c123ff7445697": "2026-11-29T08:43:53.608404+00:00",
   "787f83c9c6fa2232": "2026-11-15T05:28:10.649148+00:00",
   "78d3c4569e80db69": "2026-11-13T17:09:11.699200+00:00",
   "78ffbbe01e18bb69": "2026-11-28T10:05:18.618959+00:00",
