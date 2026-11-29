@@ -1,6 +1,6 @@
 {
  "daily": {
-  "count": 4,
+  "count": 6,
   "date": "2026-11-29"
  },
  "failures": {},
@@ -9,9 +9,9 @@
  },
  "initialized": true,
  "last_post": {
-  "at": "2026-11-29T08:43:53.622290+00:00",
-  "id": "1405471502649229_122107857951555618",
-  "title": "Govt urges citizens to treasure education"
+  "at": "2026-11-29T09:44:00.133692+00:00",
+  "id": "1405471502649229_122107898685555618",
+  "title": "NHCC congratulate Anna Musonda for winning Miss Heritage International Pageant 2026"
  },
  "recent_titles": [
   {
@@ -193,6 +193,18 @@
    "s": "-Chongwe District Education Board Secretary Priscilla Mwanza has encouraged learners at Ranchdale Academy to treasure education as they progress in their education journey. Ms Mwanza, who was represented by the Human Resource Officer Joyce Musonda, says education has no age limit hence the need to embrace it for a better and educated citizenry that will […]",
    "t": "govt urges citizens to treasure education",
    "title": "Govt urges citizens to treasure education"
+  },
+  {
+   "at": "2026-11-29T09:43:34.320590+00:00",
+   "s": "This content is for members only. Visit the site and log in/register to read.",
+   "t": "haalubono names 23 for denmark friendly",
+   "title": "Haalubono names 23 for Denmark friendly"
+  },
+  {
+   "at": "2026-11-29T09:44:00.111746+00:00",
+   "s": "The National Heritage Conservation Commission (NHCC) has congratulated Miss Heritage Zambia Anna Musonda for winning three international awards at the recently concluded Miss Heritage International Pageant 2026 in Thailand. Ms Musonda received the Leadership Award, Empowerment Award and Media Influence Award, and was also named Environmental Ambassador 2026. NHCC Executive Director Kagosi Mwamulowe described the […]",
+   "t": "nhcc congratulate anna musonda for winning miss heritage international pageant 2026",
+   "title": "NHCC congratulate Anna Musonda for winning Miss Heritage International Pageant 2026"
   }
  ],
  "seen": {
@@ -446,6 +458,7 @@
   "8a4ddc8267bcbb62": "2026-11-29T07:51:05.600234+00:00",
   "8af6667500e0e965": "2026-11-15T15:18:01.906332+00:00",
   "8cd5aef83c3a1d22": "2026-11-18T19:49:19.321469+00:00",
+  "8d079d5c0fedec0d": "2026-11-29T09:43:34.320551+00:00",
   "8e0b548ddae090c9": "2026-11-22T08:00:30.831308+00:00",
   "8eeb8711170c457d": "2026-11-28T19:19:15.294291+00:00",
   "904d943f7d19fc9a": "2026-11-20T20:39:31.032832+00:00",
@@ -548,6 +561,7 @@
   "c8386517f5bca91a": "2026-11-14T18:27:26.975677+00:00",
   "c8f9d558c46652ea": "2026-11-27T04:55:39.917860+00:00",
   "c99b10248b8a5f2b": "2026-11-23T14:16:42.900246+00:00",
+  "c9ad38a44c0a9385": "2026-11-29T09:44:00.111706+00:00",
   "c9b11e44a6b07e87": "2026-11-26T11:48:31.924562+00:00",
   "c9b510b541383c4d": "2026-11-11T12:28:41.484095+00:00",
   "c9e942f13aacd371": "2026-11-13T10:33:40.271368+00:00",
