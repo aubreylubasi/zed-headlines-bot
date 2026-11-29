@@ -1,6 +1,6 @@
 {
  "daily": {
-  "count": 6,
+  "count": 8,
   "date": "2026-11-29"
  },
  "failures": {},
@@ -9,9 +9,9 @@
  },
  "initialized": true,
  "last_post": {
-  "at": "2026-11-29T09:44:00.133692+00:00",
-  "id": "1405471502649229_122107898685555618",
-  "title": "NHCC congratulate Anna Musonda for winning Miss Heritage International Pageant 2026"
+  "at": "2026-11-29T10:46:27.369558+00:00",
+  "id": "1405471502649229_122107944813555618",
+  "title": "President Tshisekedi samples Zambia’s tourism"
  },
  "recent_titles": [
   {
@@ -205,6 +205,18 @@
    "s": "The National Heritage Conservation Commission (NHCC) has congratulated Miss Heritage Zambia Anna Musonda for winning three international awards at the recently concluded Miss Heritage International Pageant 2026 in Thailand. Ms Musonda received the Leadership Award, Empowerment Award and Media Influence Award, and was also named Environmental Ambassador 2026. NHCC Executive Director Kagosi Mwamulowe described the […]",
    "t": "nhcc congratulate anna musonda for winning miss heritage international pageant 2026",
    "title": "NHCC congratulate Anna Musonda for winning Miss Heritage International Pageant 2026"
+  },
+  {
+   "at": "2026-11-29T10:45:06.757991+00:00",
+   "s": "This content is for members only. Visit the site and log in/register to read.",
+   "t": "nkana stay top after hard fought win over trident",
+   "title": "Nkana stay top after hard-fought win over Trident"
+  },
+  {
+   "at": "2026-11-29T10:46:27.359287+00:00",
+   "s": "President of the Democratic Republic of Congo, Félix Tshisekedi, has sampled Zambia’s tourism attractions during a visit to the Victoria Falls and the Mukuni Big Five Safari, hosted by President Hakainde Hichilema. Chief Mukuni of Kazungula District, who received the two Heads of State at Mukuni Big Five, has expressed happiness at hosting the leaders, […]",
+   "t": "president tshisekedi samples zambia s tourism",
+   "title": "President Tshisekedi samples Zambia’s tourism"
   }
  ],
  "seen": {
@@ -404,6 +416,7 @@
   "66d1e06da59fd2a2": "2026-11-16T16:17:18.781549+00:00",
   "67049820b358187d": "2026-11-21T04:32:08.442251+00:00",
   "6923eaa409f8cfcd": "2026-11-13T12:48:17.060681+00:00",
+  "699ad799c07ccb6e": "2026-11-29T10:46:27.359251+00:00",
   "6a3d97e9c1d9d30c": "2026-11-21T19:57:01.448178+00:00",
   "6a46f90a45b53f99": "2026-11-11T12:28:41.484095+00:00",
   "6a70754fe3eee841": "2026-11-11T12:28:41.484095+00:00",
@@ -435,6 +448,7 @@
   "7bbba7d387a8f560": "2026-11-14T13:30:35.584637+00:00",
   "7c6808618952dd85": "2026-11-28T06:52:04.469842+00:00",
   "7d63e4dcbce857c0": "2026-11-20T12:36:03.660921+00:00",
+  "7d6f2c13931ad6ef": "2026-11-29T10:45:06.757958+00:00",
   "7df499ed1ef35ce6": "2026-11-15T12:31:58.813170+00:00",
   "7e5e1bb46cfcf74c": "2026-11-14T13:30:15.056309+00:00",
   "8073993a1ab6400b": "2026-11-19T14:43:34.650871+00:00",
