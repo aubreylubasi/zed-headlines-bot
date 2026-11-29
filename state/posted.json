@@ -1,6 +1,6 @@
 {
  "daily": {
-  "count": 16,
+  "count": 17,
   "date": "2026-11-29"
  },
  "failures": {},
@@ -9,9 +9,9 @@
  },
  "initialized": true,
  "last_post": {
-  "at": "2026-11-29T15:22:42.382357+00:00",
-  "id": "1405471502649229_122108164977555618",
-  "title": "Tonse Pamodzi demands clarity from Hichilema on presidential term limits"
+  "at": "2026-11-29T16:24:41.003660+00:00",
+  "id": "1405471502649229_122108220267555618",
+  "title": "Zambia’s gold reserves hit US$500.9 million as BoZ strengthens external buffers"
  },
  "recent_titles": [
   {
@@ -223,6 +223,12 @@
    "s": "",
    "t": "tonse pamodzi demands clarity from hichilema on presidential term limits",
    "title": "Tonse Pamodzi demands clarity from Hichilema on presidential term limits"
+  },
+  {
+   "at": "2026-11-29T16:24:40.998093+00:00",
+   "s": "",
+   "t": "zambia s gold reserves hit us 500 9 million as boz strengthens external buffers",
+   "title": "Zambia’s gold reserves hit US$500.9 million as BoZ strengthens external buffers"
   }
  ],
  "seen": {
@@ -381,6 +387,7 @@
   "4e95deb770ccfc91": "2026-11-25T18:39:13.732582+00:00",
   "507b936216dc9644": "2026-11-14T12:22:56.476020+00:00",
   "50a970992ea2e172": "2026-11-11T12:28:41.484095+00:00",
+  "510cd332b4ae9f05": "2026-11-29T16:24:40.998051+00:00",
   "51c035191b8f9757": "2026-11-18T10:26:24.317061+00:00",
   "524602ccff7f9a5b": "2026-11-11T12:28:41.484095+00:00",
   "527f40b173a368b9": "2026-11-19T16:58:11.685276+00:00",
@@ -607,6 +614,7 @@
   "cdca762bbaaee483": "2026-11-25T18:40:05.295630+00:00",
   "ce0c05d3eda60738": "2026-11-27T20:29:30.729456+00:00",
   "ce124c119d2ce41f": "2026-11-11T12:28:41.484095+00:00",
+  "ce4cd2b3c120d34e": "2026-11-29T16:24:26.722104+00:00",
   "ce63a80dea3c2cb9": "2026-11-21T11:23:15.697121+00:00",
   "cf2881d28392fe6a": "2026-11-11T12:28:41.484095+00:00",
   "cf7e4c9165eda42d": "2026-11-28T12:51:52.365102+00:00",
