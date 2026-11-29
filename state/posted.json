@@ -1,6 +1,6 @@
 {
  "daily": {
-  "count": 12,
+  "count": 14,
   "date": "2026-11-29"
  },
  "failures": {},
@@ -9,17 +9,11 @@
  },
  "initialized": true,
  "last_post": {
-  "at": "2026-11-29T12:47:23.950208+00:00",
-  "id": "1405471502649229_122108039361555618",
-  "title": "“My wife slept with my sister’s husband, claims she was too drunk to remember”"
+  "at": "2026-11-29T14:41:59.150364+00:00",
+  "id": "1405471502649229_122108131161555618",
+  "title": "Lightning kills 11-yr-old, injures 2 at Solwezi football pitch"
  },
  "recent_titles": [
-  {
-   "at": "2026-11-27T14:12:28.600563+00:00",
-   "s": "",
-   "t": "techbytes south african ai start up secures 1 67 million to advance robotics technology",
-   "title": "Techbytes: South African AI start-up secures $1.67 million to advance robotics technology"
-  },
   {
    "at": "2026-11-27T15:15:33.224637+00:00",
    "s": "At the time of writing, I am preparing to take my children’s adventure book, Jebby the Jellybean living with Diabetes, into a Year 3 classroom and then to a Bookworld signing. The timing feels important. This past Friday, 20 November, was World Children’s Day, and this year’s theme is “My Day. My Rights. My Future.” […]",
@@ -217,6 +211,18 @@
    "s": "This content is for members only. Visit the site and log in/register to read.",
    "t": "my wife slept with my sister s husband claims she was too drunk to remember",
    "title": "“My wife slept with my sister’s husband, claims she was too drunk to remember”"
+  },
+  {
+   "at": "2026-11-29T14:41:19.934942+00:00",
+   "s": "",
+   "t": "former kenyan governor sentenced to 25 years in prison for murder of pregnant student",
+   "title": "Former Kenyan governor sentenced to 25 years in prison for murder of pregnant student"
+  },
+  {
+   "at": "2026-11-29T14:41:59.128230+00:00",
+   "s": "This content is for members only. Visit the site and log in/register to read.",
+   "t": "lightning kills 11 yr old injures 2 at solwezi football pitch",
+   "title": "Lightning kills 11-yr-old, injures 2 at Solwezi football pitch"
   }
  ],
  "seen": {
@@ -355,6 +361,7 @@
   "45d42dcadd18ba31": "2026-11-11T12:28:41.484095+00:00",
   "460444770de7d065": "2026-11-28T12:52:10.733571+00:00",
   "461c59c3bc35b52f": "2026-11-24T03:48:12.317724+00:00",
+  "469aa6fd18c49265": "2026-11-29T14:41:19.934907+00:00",
   "4727696ca03969ec": "2026-11-14T12:29:47.351297+00:00",
   "47369327345b2086": "2026-11-26T08:24:47.483102+00:00",
   "4781b246e7f5acb7": "2026-11-21T03:30:28.870019+00:00",
@@ -447,6 +454,7 @@
   "787f83c9c6fa2232": "2026-11-15T05:28:10.649148+00:00",
   "78d3c4569e80db69": "2026-11-13T17:09:11.699200+00:00",
   "78ffbbe01e18bb69": "2026-11-28T10:05:18.618959+00:00",
+  "792dcb32be4f11ea": "2026-11-29T14:41:59.128185+00:00",
   "79efc7533ef0f8e8": "2026-11-24T13:55:23.357102+00:00",
   "7a5fe77f72fe1660": "2026-11-28T12:00:25.927656+00:00",
   "7a6b60f7c8f406dc": "2026-11-24T04:53:37.152169+00:00",
