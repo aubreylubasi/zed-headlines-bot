@@ -1,6 +1,6 @@
 {
  "daily": {
-  "count": 6,
+  "count": 8,
   "date": "2026-11-30"
  },
  "failures": {},
@@ -9,17 +9,11 @@
  },
  "initialized": true,
  "last_post": {
-  "at": "2026-11-30T08:17:38.532594+00:00",
-  "id": "1405471502649229_122108633721555618",
-  "title": "Lawyer demands live broadcast of Mundubile’s treason case"
+  "at": "2026-11-30T09:46:31.492153+00:00",
+  "id": "1405471502649229_122108672337555618",
+  "title": "Haimbe arrives Geneva as Mine Ban Convention presidency takes front burner"
  },
  "recent_titles": [
-  {
-   "at": "2026-11-28T09:10:58.520441+00:00",
-   "s": "This content is for members only. Visit the site and log in/register to read.",
-   "t": "k250 000 prize for inaugural k1m kcm zfa cup champions",
-   "title": "K250,000 prize for inaugural K1m KCM-ZFA Cup Champions"
-  },
   {
    "at": "2026-11-28T10:05:18.618994+00:00",
    "s": "",
@@ -229,6 +223,18 @@
    "s": "This content is for members only. Visit the site and log in/register to read.",
    "t": "lawyer demands live broadcast of mundubile s treason case",
    "title": "Lawyer demands live broadcast of Mundubile’s treason case"
+  },
+  {
+   "at": "2026-11-30T09:45:37.732129+00:00",
+   "s": "The two-part article by Alan Whitworth and Bright Chizonde in News Diggers on 25 and 26 November asks whether the Zambia-Lobito Railway makes economic sense. Their account says nothing of the project’s first twenty years. It began in 2003, and the record of those years answers several of the questions they raise. North West Rail […]",
+   "t": "the zambia lobito railway did not start in 2023",
+   "title": "The Zambia-Lobito railway did not start in 2023"
+  },
+  {
+   "at": "2026-11-30T09:46:31.484461+00:00",
+   "s": "",
+   "t": "haimbe arrives geneva as mine ban convention presidency takes front burner",
+   "title": "Haimbe arrives Geneva as Mine Ban Convention presidency takes front burner"
   }
  ],
  "seen": {
@@ -407,6 +413,7 @@
   "5a525e0e76103014": "2026-11-20T18:48:44.775736+00:00",
   "5acb4255f806c27f": "2026-11-15T11:55:30.166062+00:00",
   "5b0a0ea29738f77f": "2026-11-19T20:43:31.644879+00:00",
+  "5b504da893f968ab": "2026-11-30T09:46:31.484419+00:00",
   "5b7df30051ef3b58": "2026-11-23T08:07:32.049511+00:00",
   "5c51d44135f89fc7": "2026-11-17T03:24:58.012197+00:00",
   "5c5d4d8f0d00b751": "2026-11-14T12:23:17.805505+00:00",
@@ -455,6 +462,7 @@
   "74cf77b5e407b027": "2026-11-12T08:50:19.824707+00:00",
   "75c83ef64fbc77e9": "2026-11-23T11:46:48.664959+00:00",
   "75c89055f7d7bef1": "2026-11-11T12:28:41.484095+00:00",
+  "76ad0e9b915d486b": "2026-11-30T09:45:37.732093+00:00",
   "7730600117344ab6": "2026-11-11T19:15:22.908757+00:00",
   "773b2ffa857fecac": "2026-11-14T20:52:27.220341+00:00",
   "77571c4c6c4b14af": "2026-11-19T06:55:08.401082+00:00",
