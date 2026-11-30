@@ -1,6 +1,6 @@
 {
  "daily": {
-  "count": 2,
+  "count": 4,
   "date": "2026-11-30"
  },
  "failures": {},
@@ -9,9 +9,9 @@
  },
  "initialized": true,
  "last_post": {
-  "at": "2026-11-30T05:05:34.026527+00:00",
-  "id": "1405471502649229_122108549205555618",
-  "title": "Zambia’s Two Term Limit: A foundational Democratic Safeguard And Why It Must Stand"
+  "at": "2026-11-30T06:36:05.078696+00:00",
+  "id": "1405471502649229_122108581209555618",
+  "title": "Zambia, DRC launch US$668 million interconnector"
  },
  "recent_titles": [
   {
@@ -217,6 +217,18 @@
    "s": "The Zambia Council of Activists (ZACA) opposes the removal of the presidential two-term limit. We state that plainly and without hedging. This is not a position against any individual, political party or administration. It is a position in defence of a constitutional principle: presidential power must have limits, and no individual should become bigger than […]",
    "t": "zambia s two term limit a foundational democratic safeguard and why it must stand",
    "title": "Zambia’s Two Term Limit: A foundational Democratic Safeguard And Why It Must Stand"
+  },
+  {
+   "at": "2026-11-30T06:35:26.314622+00:00",
+   "s": "This content is for members only. Visit the site and log in/register to read.",
+   "t": "we ll choose hh s successor when the time comes imenda",
+   "title": "We’ll choose HH’s successor when the time comes – Imenda"
+  },
+  {
+   "at": "2026-11-30T06:36:05.064022+00:00",
+   "s": "President Hakainde Hichilema says the construction of the Chambishi East-New Kasumbalesa Transnational Interconnector Project will enhance energy security for both Zambia and the Democratic Republic of Congo (DRC), while supporting increased investment in the mining and mineral processing sectors. The President said the 330-kilovolt power interconnector is a strategic investment that will enhance electricity transmission […]",
+   "t": "zambia drc launch us 668 million interconnector",
+   "title": "Zambia, DRC launch US$668 million interconnector"
   }
  ],
  "seen": {
@@ -231,6 +243,7 @@
   "0343e206c4d89128": "2026-11-26T11:48:08.095743+00:00",
   "03ce92611cd3cc7a": "2026-11-12T11:47:20.082399+00:00",
   "048396251bd6a302": "2026-11-14T15:16:15.391298+00:00",
+  "04e2650c6f2fc308": "2026-11-30T06:36:05.063986+00:00",
   "050961e2aba6c7c1": "2026-11-20T08:11:05.830788+00:00",
   "056d6ad2d59a3da8": "2026-11-18T06:55:25.693175+00:00",
   "05c1d0f4d276fef8": "2026-11-20T10:25:22.810433+00:00",
@@ -486,6 +499,7 @@
   "8cd5aef83c3a1d22": "2026-11-18T19:49:19.321469+00:00",
   "8d079d5c0fedec0d": "2026-11-29T09:43:34.320551+00:00",
   "8e0b548ddae090c9": "2026-11-22T08:00:30.831308+00:00",
+  "8eda26a1f7015122": "2026-11-30T06:35:26.314582+00:00",
   "8eeb8711170c457d": "2026-11-28T19:19:15.294291+00:00",
   "904d943f7d19fc9a": "2026-11-20T20:39:31.032832+00:00",
   "90a72af9980bad46": "2026-11-21T19:04:39.342724+00:00",
@@ -604,7 +618,7 @@
   "cdca762bbaaee483": "2026-11-25T18:40:05.295630+00:00",
   "ce0c05d3eda60738": "2026-11-27T20:29:30.729456+00:00",
   "ce124c119d2ce41f": "2026-11-11T12:28:41.484095+00:00",
-  "ce4cd2b3c120d34e": "2026-11-29T16:24:26.722104+00:00",
+  "ce4cd2b3c120d34e": "2026-11-30T06:36:05.064932+00:00",
   "ce63a80dea3c2cb9": "2026-11-21T11:23:15.697121+00:00",
   "cf2881d28392fe6a": "2026-11-11T12:28:41.484095+00:00",
   "cf7e4c9165eda42d": "2026-11-28T12:51:52.365102+00:00",
