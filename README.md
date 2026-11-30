@@ -144,3 +144,7 @@ To pause the bot: **Actions → Zambia News Bot → ⋯ → Disable workflow**.
 | `posted.json` (on the `state` branch) | created automatically: which stories have been posted |
 | `get_page_token.py` | optional helper for step 3 |
 | `PRIVACY.md` | privacy policy Meta asks for when you create the app |
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
