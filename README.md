@@ -15,7 +15,7 @@ to your Page as a headline with the article link (Facebook adds the photo previe
 It runs free on **GitHub Actions**, so your computer doesn't need to be on.
 
 What it handles for you:
-- **No double posts.** It remembers every story it has posted (`state/posted.json`).
+- **No double posts.** It remembers every story it has posted (`posted.json` on the `state` branch, so the code history on main stays clean).
 - **No repeats across sites.** If Mwebantu and ZNBC both cover the same story, it's posted once.
 - **No flooding.** At most 2 posts per run and 30 per day. Nothing is posted between 23:00 and 05:00, and stories older than 12 hours are skipped.
 - **Variety.** Each run takes from different sites before a second story from the same site.
@@ -141,6 +141,6 @@ To pause the bot: **Actions → Zambia News Bot → ⋯ → Disable workflow**.
 | `bot.py` | the bot |
 | `config.toml` | settings and news sources (edit this one) |
 | `.github/workflows/news-bot.yml` | runs the bot every 20 minutes on GitHub |
-| `state/posted.json` | created automatically: which stories have been posted |
+| `posted.json` (on the `state` branch) | created automatically: which stories have been posted |
 | `get_page_token.py` | optional helper for step 3 |
 | `PRIVACY.md` | privacy policy Meta asks for when you create the app |

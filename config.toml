@@ -37,11 +37,13 @@ block_keywords = ["sponsored", "sponsored content", "advertorial", "advertisemen
 # What each Facebook post says. The article link is attached separately,
 # so Facebook shows a preview card (photo + headline) underneath.
 # Placeholders: {title} {summary} {source} {hashtags} {link}
-# ({source} is the outlet's name – left out on purpose; add it back if you ever want it.)
+# {source} credits the outlet(s) the story came from. Keep it: crediting sources
+# protects the page from copyright reports and Facebook's unoriginal-content rules.
 post_template = """🇿🇲 {title}
 
 {summary}
 
+Source: {source}
 {hashtags}"""
 
 # Add a short 1–2 sentence teaser from the site's feed into {summary}.

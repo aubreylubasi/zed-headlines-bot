@@ -28,6 +28,17 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
+      # The bot's memory lives on its own "state" branch, so main only holds code.
+      - uses: actions/checkout@v6
+        with:
+          ref: state
+          path: .state
+
+      - name: Load which stories were posted
+        run: |
+          mkdir -p state
+          if [ -f .state/posted.json ]; then cp .state/posted.json state/posted.json; fi
+
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -48,14 +59,16 @@ jobs:
       - name: Save which stories were posted
         if: always() && (github.event_name == 'schedule' || github.event.inputs.mode == 'post')
         run: |
+          [ -f state/posted.json ] || { echo "Nothing to save."; exit 0; }
+          cp state/posted.json .state/posted.json
+          cd .state
           git config user.name  "zambia-news-bot"
           git config user.email "zambia-news-bot@users.noreply.github.com"
-          mkdir -p state
-          git add state/
+          git add posted.json
           if git diff --cached --quiet; then
             echo "No changes to save."
           else
-            git commit -m "Update posted stories [skip ci]"
-            git pull --rebase --autostash
-            git push
+            # Keep the state branch at one commit so the history never grows.
+            git commit --amend -m "Posted stories" --date="now"
+            git push --force origin state
           fi

@@ -450,7 +450,7 @@ def build_message(story: dict, settings: dict) -> str:
     message = settings["post_template"].format(
         title=story.get("ai_title") or story["title"],
         summary=summary,
-        source=story["source"],
+        source=story.get("credit") or story["source"],
         hashtags=settings.get("hashtags", ""),
         link=story["link"],
     )
@@ -758,7 +758,7 @@ def gather_reports(story: dict, all_stories: list[dict], ai: dict, threshold: fl
                 log(f"   ↪ couldn't read article page ({short_error(e)}) – using feed teaser")
         if len(text) < 200:
             text = clean_summary(s.get("summary_text", ""), s["title"], 2000) or text
-        reports.append({"headline": s["title"], "text": text})
+        reports.append({"headline": s["title"], "text": text, "source": s["source"]})
     return reports
 
 
@@ -793,6 +793,8 @@ def ai_write(story: dict, all_stories: list[dict], settings: dict, ai: dict, api
                    else "the answer was cut off")
         if not problem:
             log(f"   ✍️  AI wrote {len(body.split())} words from {len(reports)} report(s)")
+            # Credit every outlet whose report went into the post.
+            story["credit"] = ", ".join(dict.fromkeys(r["source"] for r in reports))
             return headline, body
         log(f"   ↪ AI draft rejected ({problem}) – {'retrying' if attempt < 3 else 'giving up for now'}")
         # Start each retry from the original request so the model never sees its own bad draft.
