@@ -132,7 +132,7 @@ To pause the bot: **Actions → Zambia News Bot → ⋯ → Disable workflow**.
 | Run fails with **code 200 / 10** (permission) after going Live | Meta wants **Advanced Access** for `pages_manage_posts`. In the app, go to **App Review → Permissions and Features** and request it. |
 | Run fails with **code 368** | Facebook thinks the Page is posting too much. Lower `max_posts_per_day`, wait a day, then run again. |
 | A site shows ❌ in check-sources | The site may be down, may have moved its feed, or may block GitHub's servers. The bot skips it and carries on with the others. You can fix its `feed` or set `enabled = false`. |
-| Runs start a few minutes late | That's normal. GitHub delays scheduled runs when it's busy. |
+| Runs start a few minutes late | That's normal. GitHub's timer is unreliable, so each run also starts the next one itself after 20 minutes. Some waiting runs show as *cancelled*: that's the bot dropping extra copies, not an error. |
 | GitHub email: "workflow disabled" | Public repos with no activity for 60 days get paused. Open Actions and enable the workflow again. |
 
 ## Files

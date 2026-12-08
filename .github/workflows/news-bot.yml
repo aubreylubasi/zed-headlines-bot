@@ -16,10 +16,13 @@ on:
 
 permissions:
   contents: write
+  actions: write   # lets each run start the next one
 
 concurrency:
   group: zambia-news-bot
   cancel-in-progress: false
+  # Only one run at a time, plus at most one waiting. Extra waiting runs are dropped,
+  # so the chain below can never multiply.
 
 jobs:
   run:
@@ -72,3 +75,19 @@ jobs:
             git commit --amend -m "Posted stories" --date="now"
             git push --force origin state
           fi
+
+  # GitHub's timer above is unreliable: it often skips hours of runs. So every run
+  # starts the next one itself after a 20-minute wait. The timer stays as a backup
+  # that restarts the chain if it ever breaks.
+  next-run:
+    needs: run
+    if: always() && (github.event_name == 'schedule' || github.event.inputs.mode == 'post')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Wait 20 minutes, then start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 1200
+          gh workflow run news-bot.yml --repo "$GITHUB_REPOSITORY" --ref main -f mode=post

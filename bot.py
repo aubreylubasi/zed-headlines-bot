@@ -688,6 +688,10 @@ def call_ai(ai: dict, api_key: str, system: str, user: str) -> str:
             if r.status_code == 404:          # model name not available – try the next one
                 last_error = f"model '{model}' not found"
                 continue
+            if r.status_code in (429, 500, 503):   # model busy or overloaded – try the next one
+                last_error = f"model '{model}' busy (HTTP {r.status_code})"
+                log(f"   ↪ Gemini model '{model}' is busy (HTTP {r.status_code}) – trying another model")
+                continue
             if not r.ok:
                 raise RuntimeError(f"Gemini API HTTP {r.status_code}: {str(data.get('error', data))[:200]}")
             if model != ai["model"]:
